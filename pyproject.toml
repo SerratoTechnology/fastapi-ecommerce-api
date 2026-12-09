@@ -1,0 +1,10 @@
+[project]
+name = "fastapi-ecommerce-api"
+version = "0.1.0"
+description = "FastAPI backend for an e-commerce store with products, shopping carts, checkout, orders, and payments."
+requires-python = ">=3.15"
+dependencies = [
+    "fastapi[standard]>=0.166.0",
+    "psycopg[binary]>=3.3.10",
+    "sqlalchemy>=2.1.10",
+]
